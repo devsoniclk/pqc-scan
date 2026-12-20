@@ -13,3 +13,6 @@ keywords = ["post-quantum", "cryptography", "cbom", "sarif", "security", "ml-kem
 
 [project.scripts]
 pqc-scan = "pqc_scan.cli:main"
+
+[tool.setuptools.package-data]
+pqc_scan = ["py.typed"]
